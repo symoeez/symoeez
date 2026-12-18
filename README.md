@@ -1,16 +1,19 @@
-## Hi there 👋
+**Quantitative Trader & Systems Developer** building low-latency execution engines, real-time market data pipelines, and AI-driven financial infrastructure.
 
-<!--
-**symoeez/symoeez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 **Education:** B.S. in Computer Science *(Software Architecture & Development)* — *Virtual University*
 
-Here are some ideas to get you started:
+### 🛠️ Core Stack & Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Engineering:** Python, SQL, FastAPI, AsyncIO, REST APIs, System Architecture
+- **Quant & Data:** Algorithmic Trading, Time Series Analysis, Financial Data Analysis, Data Visualization
+- **AI & Security:** Model Context Protocol (MCP), AI Agents, LLMs, Prompt Engineering, Cryptography & Cybersecurity
+
+### 📜 Certifications
+
+- **Financial Markets** — *Yale University*
+- **Economics of Money and Banking** — *Columbia University*
+- **Computer Science for Game Development** — *Harvard University*
+- **The Future of Payment Technology** — *University of Michigan*
+- **Data Science in the Games Industry** — *University of Dundee*
+- **The Cyber Security Landscape** — *Coventry University*
+- **An Introduction to Cryptography** — *Coventry University*
